@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Tajuddin Syed — CV (Hybrid)</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Libraries used for PDF/DOCX export -->
+  <script defer src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/html-docx-js/dist/html-docx.js"></script>
+  <script defer src="script.js"></script>
+</head>
+<body>
+
+  <div class="app">
+    <div class="controls">
+      <label class="label">Accent</label>
+      <input id="colorPicker" class="color-picker" type="color" value="#ea580c" aria-label="Accent color">
+
+      <button id="themeToggle" class="btn ghost">Light</button>
+      <button id="downloadPdf" class="btn">Download PDF</button>
+      <button id="downloadDocx" class="btn ghost">Download DOCX</button>
+    </div>
+
+    <main id="cvRoot" class="paper" role="main" aria-label="Tajuddin Syed CV">
+      <header class="header">
+        <h1 class="name">TAJUDDIN SYED</h1>
+      </header>
+
+      <div class="layout">
+        <aside class="left">
+          <img id="photoPreview" class="profile-photo" alt="Profile photo" src="assets/default-profile.svg">
+
+          <div class="upload">
+            <label class="btn ghost file-label">
+              Choose Photo
+              <input id="photoInput" type="file" accept="image/*" class="file-input">
+            </label>
+            <button id="removePhoto" class="btn ghost" style="display:none;">Remove</button>
+          </div>
+
+          <h3 class="heading">CONTACT</h3>
+          <div class="text">Phone: +91-1234567890</div>
+          <div class="text">Email: tajusyed7@.com</div>
+          <div class="text"> Andhra Pradesh, India</div>
+
+          <h3 class="heading">TECHNICAL SKILLS</h3>
+          <ul class="list">
+            <li>Java, Spring Boot, REST APIs, Microservices</li>
+            <li>AWS, PCF, Apache Kafka, JUnit, Jenkins, Maven, MySQL</li>
+            <li>MS Office, Jira, WinSCP, Putty, Agile, Testing</li>
+            <li>Cyber Security, Python, HTML5, CSS, Networking, ITIL</li>
+          </ul>
+
+          <h3 class="heading">EDUCATION</h3>
+          <ul class="list">
+            <li>BSc — Government College, Kadapa (2021)</li>
+            <li>Matriculation — SS E.M. High School (2016)</li>
+          </ul>
+        </aside>
+
+        <section class="right">
+          <h4 class="section-title">PROFILE</h4>
+          <p class="para">Results-driven IT professional with hands-on experience in software development, testing, and desktop support. Skilled in application deployment, system troubleshooting, and domain infrastructure management. Seeking a role that leverages technical expertise and supports organizational success.</p>
+
+          <h4 class="section-title">WORK EXPERIENCE</h4>
+
+          <div class="exp">
+            <div class="exp-item">
+              <div class="job-title">Software Engineer — Capgemini, Hyderabad</div>
+              <div class="job-date">2023 – 2025</div>
+              <ul class="bullets">
+                <li>Designed and deployed 10+ enterprise applications, improving development efficiency by 20%.</li>
+                <li>Performed 250+ functional and regression tests, improving software quality by 15%.</li>
+                <li>Diagnosed and resolved 95% of system issues, ensuring timely delivery.</li>
+              </ul>
+            </div>
+
+            <div class="exp-item">
+              <div class="job-title">Desktop Support Engineer — Capgemini, Hyderabad</div>
+              <div class="job-date">2022 – 2023</div>
+              <ul class="bullets">
+                <li>Managed IT support via ServiceNow with ITIL best practices.</li>
+                <li>Installed and troubleshot MS Outlook & Office 365; managed ADUC and GPOs.</li>
+                <li>Handled DNS, DHCP, trust relationships, and account lockouts.</li>
+              </ul>
+            </div>
+          </div>
+        </section>
+      </div>
+    </main>
+  </div>
+
+  <!-- Share floating action -->
+  <button id="shareBtn" class="share-fab" aria-label="Share CV">Share</button>
+  <div id="toast" class="toast" role="status" aria-live="polite">Link copied</div>
+
+</body>
+</html>
